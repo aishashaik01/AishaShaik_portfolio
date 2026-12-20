@@ -24,7 +24,7 @@ International Baccalaureate (IB) Diploma Program
 
 [Project 3](https://aishashaik01.github.io/AishaShaik_portfolio/projects/Project3.html)
 
-[Parkinsons Project](https://aishashaik01.github.io/AishaShaik_portfolio/projects/ParkinsonsProject.html)
+[Parkinsons Project](./projects/ParkinsonsProject.html)
 
 
 
